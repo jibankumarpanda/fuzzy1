@@ -32,7 +32,7 @@ public class animal {
         public String tail;
         public String colour;
         public String Stay;
-     public cat(String name, String Type, String origin,String tail, String colour,String stay){
+    public cat(String name, String Type, String origin,String tail, String colour,String stay){
         super(name,Type,origin);
         super.meaow();
         }

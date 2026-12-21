@@ -5,6 +5,13 @@
     "version": "0.2.0",
     "configurations": [
         {
+            "type": "java",
+            "name": "main",
+            "request": "launch",
+            "mainClass": "polymorphisum.main",
+            "projectName": "Java_f0ee9dd3"
+        },
+        {
             "type": "jdk",
             "request": "launch",
             "name": "Launch Java App"

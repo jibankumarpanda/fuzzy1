@@ -12,8 +12,13 @@ public class student{
         return this.gf;
     }
 
-    public void setID(int a){
-        this.id = a;
+    // public void setID(int a){
+    //     this.id = a;
+    // }
+    public int setID(int a){
+        if(a<100)
+        this.id = a;  
+        return 0;
     }
 
     public student(){
